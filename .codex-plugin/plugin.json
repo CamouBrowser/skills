@@ -1,0 +1,44 @@
+{
+  "name": "camou-browser",
+  "version": "0.1.0",
+  "description": "Open-source browser for AI agents: Camoucat, formerly Camoufox, 15k+ GitHub stars. Read pages, click, type, fill in forms and hand the window to the user.",
+  "author": {
+    "name": "CamouBrowser",
+    "email": "support@camoubrowser.com",
+    "url": "https://camoubrowser.com"
+  },
+  "homepage": "https://camoubrowser.com",
+  "repository": "https://github.com/CamouBrowser/skills",
+  "license": "MIT",
+  "keywords": [
+    "browser",
+    "browser-automation",
+    "ai-agents",
+    "mcp",
+    "firefox",
+    "camoucat",
+    "camoufox",
+    "camoubrowser"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "CamouBrowser",
+    "shortDescription": "Open-source browser for agents",
+    "longDescription": "Open-source browser for AI agents: Camoucat, formerly Camoufox, 15k+ GitHub stars. Read pages, click, type, fill in forms and hand the window to the user.",
+    "developerName": "CamouBrowser",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://camoubrowser.com",
+    "privacyPolicyURL": "https://camoubrowser.com/legal/privacy/",
+    "termsOfServiceURL": "https://camoubrowser.com/legal/terms/",
+    "defaultPrompt": [
+      "Open example.com in Camoucat and tell me what the page says"
+    ],
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.svg"
+  }
+}

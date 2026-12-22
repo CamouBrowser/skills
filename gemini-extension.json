@@ -1,0 +1,15 @@
+{
+  "name": "camou-browser",
+  "version": "0.1.0",
+  "description": "Open-source browser for AI agents: Camoucat, formerly Camoufox, 15k+ GitHub stars. Read pages, click, type, fill in forms and hand the window to the user.",
+  "mcpServers": {
+    "camoucat": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "camoucat@0.5.12",
+        "mcp"
+      ]
+    }
+  }
+}

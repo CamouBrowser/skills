@@ -1,0 +1,27 @@
+{
+  "name": "camou-browser",
+  "version": "0.1.0",
+  "description": "Open-source browser for AI agents: Camoucat, formerly Camoufox, 15k+ GitHub stars. Read pages, click, type, fill in forms and hand the window to the user.",
+  "author": {
+    "name": "CamouBrowser",
+    "email": "support@camoubrowser.com",
+    "url": "https://camoubrowser.com"
+  },
+  "homepage": "https://camoubrowser.com",
+  "repository": "https://github.com/CamouBrowser/skills",
+  "license": "MIT",
+  "keywords": [
+    "browser",
+    "browser-automation",
+    "ai-agents",
+    "mcp",
+    "firefox",
+    "camoucat",
+    "camoufox",
+    "camoubrowser"
+  ],
+  "displayName": "CamouBrowser",
+  "logo": "assets/logo.svg",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
