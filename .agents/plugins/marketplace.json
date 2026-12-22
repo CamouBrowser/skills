@@ -5,7 +5,7 @@
   },
   "plugins": [
     {
-      "name": "camou-browser",
+      "name": "camoubrowser",
       "source": {
         "source": "local",
         "path": "./"

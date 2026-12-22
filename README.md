@@ -16,8 +16,14 @@ You need Node.js 22.15 or newer.
 **Claude Code**
 
 ```
-/plugin marketplace add CamouBrowser/skills
-/plugin install camou-browser@camoubrowser
+/plugin install camoubrowser --marketplace CamouBrowser/skills
+```
+
+The same plugin also installs under the browser's own names. You only need one of the three:
+
+```
+/plugin install camoucat --marketplace CamouBrowser/skills
+/plugin install camoufox --marketplace CamouBrowser/skills
 ```
 
 **Codex**
@@ -37,8 +43,10 @@ gemini extensions install https://github.com/CamouBrowser/skills
 **OpenClaw**
 
 ```bash
-clawhub install camou-browser
+clawhub install camoubrowser
 ```
+
+`camoucat` and `camoufox` install the same skill.
 
 **Hermes, Cursor, OpenCode, Copilot and other agents**
 

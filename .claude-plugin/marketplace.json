@@ -9,7 +9,17 @@
   },
   "plugins": [
     {
-      "name": "camou-browser",
+      "name": "camoubrowser",
+      "source": "./",
+      "description": "Open-source browser for AI agents: Camoucat, formerly Camoufox, 15k+ GitHub stars. Read pages, click, type, fill in forms and hand the window to the user."
+    },
+    {
+      "name": "camoucat",
+      "source": "./",
+      "description": "Open-source browser for AI agents: Camoucat, formerly Camoufox, 15k+ GitHub stars. Read pages, click, type, fill in forms and hand the window to the user."
+    },
+    {
+      "name": "camoufox",
       "source": "./",
       "description": "Open-source browser for AI agents: Camoucat, formerly Camoufox, 15k+ GitHub stars. Read pages, click, type, fill in forms and hand the window to the user."
     }
