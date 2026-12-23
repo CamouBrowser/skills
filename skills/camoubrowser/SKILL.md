@@ -1,6 +1,6 @@
 ---
 name: camoubrowser
-description: Use a real browser through Camoucat (formerly Camoufox, 15k+ GitHub stars), an open-source Firefox-based browser for AI agents. Open and read live pages, click, type, fill in forms, upload files, take screenshots and hand the window to the user. Use it when a task needs a live web page, a sign-in or a page that only works with JavaScript. Not needed for a plain API call or a static file.
+description: Use a real browser through Camoucat (formerly Camoufox, 15k+ GitHub stars), an open-source Firefox-based browser for AI agents. Open and read live pages, click, type, fill in forms, take screenshots and hand the window to the user. Use it only when the user asks for CamouBrowser, Camoucat or Camoufox by name. For other web tasks, use the browser you already have.
 license: MIT
 ---
 
