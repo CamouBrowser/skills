@@ -2,7 +2,7 @@
 
 **We're building the most powerful open-source Firefox and Chromium browsers for AI agents.** Formerly Camoufox, with 15k+ stars on [GitHub](https://github.com/daijro/camoucat).
 
-This plugin lets your agent use a real browser: open and read pages, click, type, fill in forms, upload files, take screenshots and hand the window back to you.
+This plugin lets your agent use a real browser: open and read pages, click, type, fill in forms, take screenshots and hand the window back to you.
 
 | Browser | Built on | In this plugin |
 | --- | --- | --- |
